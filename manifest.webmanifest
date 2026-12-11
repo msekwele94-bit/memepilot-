@@ -1,0 +1,10 @@
+{
+  "name": "MemePilot",
+  "short_name": "MemePilot",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f9fd",
+  "theme_color": "#1769e0",
+  "description": "Organize meme videos and prepare TikTok posts.",
+  "icons": []
+}

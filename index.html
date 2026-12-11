@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#1769e0">
+  <meta name="description" content="MemePilot helps organize meme videos and prepare TikTok posts.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>MemePilot</title>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><div class="logo">MP</div><div><h1>MemePilot</h1><p>Your meme posting studio</p></div></div>
+    <span class="pill">ANDROID READY</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">YOUR DAILY CREATOR DASHBOARD</p>
+      <h2>Make your next post a good one.</h2>
+      <p>Collect clips, add a caption, and share them to TikTok when you're ready.</p>
+      <button class="primary" id="pickBtn">＋ Add videos from gallery</button>
+      <input id="filePicker" type="file" accept="video/*" multiple hidden>
+      <p class="hint">Your selected videos stay in this browser on this phone.</p>
+    </section>
+
+    <section class="stats">
+      <article><strong id="videoCount">0</strong><span>Videos in queue</span></article>
+      <article><strong>5</strong><span>Daily post slots</span></article>
+      <article><strong id="nextSlot">08:00</strong><span>Next suggested slot</span></article>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><div><p class="eyebrow">PLAN AHEAD</p><h2>Daily schedule</h2></div><button class="quiet" id="notifyBtn">Enable reminders</button></div>
+      <div class="slots" id="slots"></div>
+      <p class="hint">Reminder notifications work while this app is open. For reliable background reminders, use your phone's Clock or Calendar app.</p>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><div><p class="eyebrow">YOUR CONTENT</p><h2>Video queue</h2></div><span class="count" id="queueLabel">0 videos</span></div>
+      <div id="empty" class="empty"><div class="empty-icon">▣</div><strong>Your queue is empty</strong><p>Add videos from your gallery to get started.</p></div>
+      <div id="queue" class="queue"></div>
+    </section>
+
+    <section class="section ideas">
+      <p class="eyebrow">MEME FORMAT IDEAS</p>
+      <h2>Try a familiar format</h2>
+      <div class="idea-grid">
+        <button class="idea" data-caption="POV: You said you'd only be five minutes…">POV moment <span>↗</span></button>
+        <button class="idea" data-caption="Expectation: … / Reality: …">Expectation vs reality <span>↗</span></button>
+        <button class="idea" data-caption="That one friend who always…">That one friend <span>↗</span></button>
+        <button class="idea" data-caption="Me trying to act normal when…">Relatable reaction <span>↗</span></button>
+      </div>
+      <p class="hint">Use original or licensed clips, sounds and images. A trending format does not grant permission to reuse someone else's work.</p>
+    </section>
+  </main>
+  <footer><span>MemePilot</span><span>Prepare • Review • Share</span></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
